@@ -1,5 +1,7 @@
 # Patient waiting list dashboard (Power BI)
 
+![Dashboard preview](preview.png)
+
 A Power BI report on hospital waiting lists. It shows how many patients are waiting, how long they have waited, and how that splits by specialty, case type and age profile, with a switch between average and median waiting time.
 
 **File:** `healthcare.pbix`
